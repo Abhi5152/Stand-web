@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Study: FinFlow Dashboard | NovaTech Software</title>
+  <meta name="description" content="Read how NovaTech Software built the FinFlow dashboard for real-time market tracking.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+  <style>
+    .case-hero {
+      background: linear-gradient(135deg, #022c22, #059669);
+      padding: 6rem 0;
+      border-radius: var(--radius-lg);
+      margin-top: 2rem;
+      margin-bottom: 4rem;
+      text-align: center;
+    }
+    
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin: 3rem 0;
+    }
+    
+    .stat-card {
+      text-align: center;
+      padding: 2rem;
+    }
+    
+    .stat-number {
+      font-size: 3rem;
+      font-weight: 800;
+      color: var(--accent-primary);
+      margin-bottom: 0.5rem;
+      font-family: var(--font-display);
+    }
+  </style>
+</head>
+<body>
+  
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-hexagon" style="color: var(--accent-primary);"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+        NovaTech
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="team.html" class="nav-link">Team</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="btn btn-primary" style="padding: 0.5rem 1.5rem;">Let's Talk</a>
+      </div>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
+  </nav>
+
+  <main style="padding-top: 100px;">
+    <div class="container">
+      <a href="portfolio.html" style="color: var(--accent-primary); font-weight: 500; display: inline-flex; align-items: center; gap: 0.5rem;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        Back to Portfolio
+      </a>
+      
+      <div class="case-hero animate-fade-up">
+        <span style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; color: rgba(255,255,255,0.7); font-weight: bold;">Fintech</span>
+        <h1 class="title-lg" style="margin-top: 1rem; margin-bottom: 0;">FinFlow Dashboard</h1>
+      </div>
+
+      <div style="max-width: 800px; margin: 0 auto;" class="animate-fade-up delay-1">
+        <h2 style="font-size: 2rem; margin-bottom: 1.5rem;">The Challenge</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 2.5rem; font-size: 1.1rem;">FinFlow needed a high-performance web dashboard that could handle real-time streaming of financial market data without lagging or dropping frames. The existing solution was built on outdated architecture and caused severe browser performance issues during peak trading hours.</p>
+
+        <h2 style="font-size: 2rem; margin-bottom: 1.5rem;">Our Solution</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 1.1rem;">We re-architected the frontend using React and implemented a custom WebSockets abstraction layer to efficiently manage incoming data streams. For the charts, we migrated from heavy Canvas libraries to highly optimized D3.js SVG implementations that utilized virtualization.</p>
+        
+        <div class="stats-grid">
+          <div class="glass-panel stat-card">
+            <div class="stat-number">4x</div>
+            <p style="color: var(--text-secondary); font-weight: 500;">Faster Load Time</p>
+          </div>
+          <div class="glass-panel stat-card">
+            <div class="stat-number">10k+</div>
+            <p style="color: var(--text-secondary); font-weight: 500;">Updates/Second</p>
+          </div>
+          <div class="glass-panel stat-card">
+            <div class="stat-number">60fps</div>
+            <p style="color: var(--text-secondary); font-weight: 500;">UI Performance</p>
+          </div>
+        </div>
+
+        <h2 style="font-size: 2rem; margin-bottom: 1.5rem;">The Outcome</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 4rem; font-size: 1.1rem;">The new FinFlow dashboard launched flawlessly, leading to a 40% increase in user engagement and securing a $10M Series A funding round for our client based on the robust new architecture.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 1rem;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-hexagon" style="color: var(--accent-primary);"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+            NovaTech
+          </a>
+          <p style="color: var(--text-secondary);">Crafting the digital future. We deliver premium software solutions for forward-thinking companies.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="team.html">Our Team</a>
+            <a href="portfolio.html">Case Studies</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <div class="footer-links">
+            <a href="services.html">Web Development</a>
+            <a href="services.html">Mobile Apps</a>
+            <a href="services.html">Cloud Architecture</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-links">
+            <a href="mailto:hello@NovaTech.dev">hello@NovaTech.dev</a>
+            <a href="tel:+15551234567">+1 (555) 123-4567</a>
+            <p style="color: var(--text-secondary); margin-top: 0.5rem;">123 Innovation Way<br>Tech City, TC 90210</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 NovaTech Software. All rights reserved.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

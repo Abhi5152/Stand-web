@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | NovaTech Software</title>
+  <meta name="description" content="Insights and thought leadership on software development, cloud computing, and digital transformation.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+  <style>
+    .blog-card {
+      transition: transform var(--transition-smooth);
+    }
+    .blog-card:hover {
+      transform: translateY(-5px);
+    }
+    .blog-date {
+      font-size: 0.85rem;
+      color: var(--accent-primary);
+      margin-bottom: 0.5rem;
+      display: block;
+      font-weight: 500;
+    }
+    .blog-title {
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+      line-height: 1.4;
+    }
+    .blog-excerpt {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-hexagon" style="color: var(--accent-primary);"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+        NovaTech
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="team.html" class="nav-link">Team</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="btn btn-primary" style="padding: 0.5rem 1.5rem;">Let's Talk</a>
+      </div>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
+  </nav>
+
+  <main style="padding-top: 120px;">
+    <section class="section">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h1 class="title-lg animate-fade-up">Insights & <span class="gradient-text">Thoughts</span></h1>
+          <p class="subtitle animate-fade-up delay-1">Industry perspectives, tutorials, and news from our engineering team.</p>
+        </div>
+        
+        <div class="grid-3 animate-fade-up delay-2">
+          <!-- Post 1 -->
+          <article class="glass-panel blog-card">
+            <span class="blog-date">June 5, 2026 • 5 min read</span>
+            <h2 class="blog-title">The Future of Serverless Architecture in 2026</h2>
+            <p class="blog-excerpt">Explore how the latest advancements in serverless computing are changing the way we build and scale backend systems, offering unprecedented flexibility and cost savings.</p>
+            <a href="#" class="btn btn-secondary" style="font-size: 0.9rem; padding: 0.5rem 1rem;">Read Article</a>
+          </article>
+
+          <!-- Post 2 -->
+          <article class="glass-panel blog-card">
+            <span class="blog-date">May 22, 2026 • 7 min read</span>
+            <h2 class="blog-title">React vs. Vue: Choosing the Right Framework</h2>
+            <p class="blog-excerpt">An in-depth comparison of two of the most popular frontend frameworks today. We break down the pros, cons, and best use cases for enterprise applications.</p>
+            <a href="#" class="btn btn-secondary" style="font-size: 0.9rem; padding: 0.5rem 1rem;">Read Article</a>
+          </article>
+
+          <!-- Post 3 -->
+          <article class="glass-panel blog-card">
+            <span class="blog-date">May 10, 2026 • 4 min read</span>
+            <h2 class="blog-title">Optimizing Web Core Vitals for Better SEO</h2>
+            <p class="blog-excerpt">Actionable tips and strategies for improving your website's performance metrics to boost search engine rankings and deliver a better user experience.</p>
+            <a href="#" class="btn btn-secondary" style="font-size: 0.9rem; padding: 0.5rem 1rem;">Read Article</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 1rem;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-hexagon" style="color: var(--accent-primary);"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+            NovaTech
+          </a>
+          <p style="color: var(--text-secondary);">Crafting the digital future. We deliver premium software solutions for forward-thinking companies.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="team.html">Our Team</a>
+            <a href="portfolio.html">Case Studies</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <div class="footer-links">
+            <a href="services.html">Web Development</a>
+            <a href="services.html">Mobile Apps</a>
+            <a href="services.html">Cloud Architecture</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-links">
+            <a href="mailto:hello@NovaTech.dev">hello@NovaTech.dev</a>
+            <a href="tel:+15551234567">+1 (555) 123-4567</a>
+            <p style="color: var(--text-secondary); margin-top: 0.5rem;">123 Innovation Way<br>Tech City, TC 90210</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 NovaTech Software. All rights reserved.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
